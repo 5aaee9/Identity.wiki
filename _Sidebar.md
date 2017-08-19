@@ -1,4 +1,4 @@
-### Install
+* Install
 - [Basic Install](https://github.com/Indexyz/Identity/wiki/Install)
-### Config
+* Config
 - [Environment](https://github.com/Indexyz/Identity/wiki/Environment)
