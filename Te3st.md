@@ -4,7 +4,7 @@
 假设你已经安装好了 MongoDB 和 Redis 服务 并且分别运行在 localhost:27017 和 localhost:6379
 
 ## 从源代码安装
-<div class="highlight highlight-html"><pre>
+<div class="highlight highlight-source-java"><pre>
 curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.33.2/install.sh | bash    // Install nvm from 
 cd Hello
 <a href="locahost">HI</a>
